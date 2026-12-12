@@ -38,29 +38,20 @@ This list prioritizes **open-source GitHub projects and self-hostable tools** wh
 
 
 
-These are popular commercial platforms for contractor invoicing, payments, and related financial workflows:
+These are popular commercial platforms for contractor invoicing, payments, and related financial workflows, sorted by company size (valuation / market cap / revenue) descending:
 
-
-
-- **[Deel](https://www.deel.com/)** — Global contractor management and invoicing platform with compliance, payments, and contract tools.
-
-- **[Bill.com](https://www.bill.com/)** — Accounts payable and receivable automation with invoicing and payment features.
-
-- **[Tipalti](https://tipalti.com/)** — Mass payments and accounts payable automation popular with companies paying many contractors.
-
-- **[Melio](https://meliopayments.com/)** — Simple accounts payable and vendor payment platform.
-
-- **[Stampli](https://www.stampli.com/)** — AI-powered accounts payable and invoice processing.
-
-- **[AvidXchange](https://www.avidxchange.com/)** — Accounts payable automation for mid-market and enterprise.
-
-- **[Airbase](https://www.airbase.com/)** — Spend management and accounts payable platform.
-
-- **[Coupa](https://www.coupa.com/)** — Business spend management suite including invoicing and procurement.
-
-- **[Ramp](https://ramp.com/)** — Corporate cards, expense management, and bill pay.
-
-- **[Xero](https://www.xero.com/)** — Popular cloud accounting platform with strong invoicing, payments, and bank reconciliation features.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Ramp](https://ramp.com/)** | Corporate cards, expense management, and bill pay. | $0/user/mo (Free); Ramp Plus from $15/user/mo | Free forever ($0/user/mo): unlimited cards, basic bill pay, QuickBooks/Xero sync; excludes NetSuite/Sage Intacct, multi-entity, and custom multi-step approvals. | ~$60B valuation (Oct 2026); $2B+ ARR |
+| **[Deel](https://www.deel.com/)** | Global contractor management and invoicing platform with compliance, payments, and contract tools. | $0/mo (Deel HR); Contractor Mgmt from $49/contractor/mo; EOR from $599/employee/mo | Free forever for Deel HR up to 200 employees (org charts, time-off, docs); no free trial for paid contractor/EOR plans. | ~$17.3B valuation (Oct 2025); $1.5B+ ARR |
+| **[Xero](https://www.xero.com/)** | Popular cloud accounting platform with strong invoicing, payments, and bank reconciliation features. | $27/mo (Early plan) | 30-day free trial (no credit card required; read-only after); Early plan ($27/mo) caps at 20 invoices/quotes and 5 bills/mo. | ~$13B market cap; ~$1.58B USD TTM revenue |
+| **[Tipalti](https://tipalti.com/)** | Mass payments and accounts payable automation popular with companies paying many contractors. | $99/mo (AP Automation); $249/mo (Mass Payments) | No free tier and no free trial (demo/paid pilot only); paid plans include unlimited users/approvers plus per-invoice and per-payment fees. | ~$8.3B valuation; $200M+ ARR |
+| **[Coupa](https://www.coupa.com/)** | Business spend management suite including invoicing and procurement. | ~$15,000–$30,000+/yr (small deployments); Supplier Portal from $549/yr | No free tier or trial for core buyer suite; Supplier Portal has a free Registered tier (10 AI invoice uploads) and occasional 30-day trial on Supplier Advanced. | ~$8.0B take-private valuation (2023); ~$818M+ revenue |
+| **[Bill.com](https://www.bill.com/)** | Accounts payable and receivable automation with invoicing and payment features. | $49/user/mo (Essentials); $0/user/mo for Spend & Expense | Free trial available for core AP/AR software (plus $0/user/mo Spend & Expense); ~$10,000 initial payment limit and per-transaction fees ($0.59 ACH, $1.99 check). | ~$5.3B market cap; $1.65B FY26 revenue |
+| **[Melio](https://meliopayments.com/)** | Simple accounts payable and vendor payment platform. | $0/mo (Go); Core from $25/mo ($20/mo annual) + $10/mo per extra user | Free forever Go plan: 1 user only, 5 free ACH transfers/mo ($0.50 each after), and QuickBooks/Xero 2-way sync capped at first 10 payments total. | ~$2.5B acquisition valuation (2025); ~$187M ARR |
+| **[AvidXchange](https://www.avidxchange.com/)** | Accounts payable automation for mid-market and enterprise. | ~$440/mo (~$5,300+/yr estimated baseline) | No free tier and no free trial (custom quote & live demo only; scaled by invoice volume, active users, and payment transactions). | ~$2.2B take-private valuation (2025); ~$440M+ TTM revenue |
+| **[Airbase](https://www.airbase.com/)** | Spend management and accounts payable platform. | $0/mo (Essentials); Growth & Enterprise via custom quote | Free forever Essentials plan (up to ~100 employees) with cards, basic bill pay, and reimbursements; excludes multi-entity, complex approvals, and NetSuite. | ~$325M acquisition valuation (2024) |
+| **[Stampli](https://www.stampli.com/)** | AI-powered accounts payable and invoice processing. | ~$250–$1,500/mo (~$3,000–$18,000+/yr estimated) | No free tier and no free trial (personalized live demo only; priced by monthly/annual invoice volume). | ~$50M–$60M est. annual revenue ($145M+ raised) |
 
 
 
