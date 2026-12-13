@@ -5,7 +5,7 @@
 <p>
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Contractor-Invoice-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Contractor-Invoice-Management?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Contractor-Invoice-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Contractor-Invoice-Management?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -62,51 +62,51 @@ Popular commercial platforms for contractor invoicing, global payouts, and accou
 
 ## 🔓 Open-Source GitHub Projects
 
-Open-source and self-hostable tools for contractor invoicing, freelance billing, time tracking, and financial management — sorted by GitHub stars (descending) within each category.
+Open-source and self-hostable tools for contractor invoicing, freelance billing, time tracking, and financial management — sorted by GitHub_Stars (descending) within each category.
 
 ### 🧾 Dedicated Invoicing Applications
 
-- **[Invoice Ninja (invoiceninja/invoiceninja)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja (invoiceninja/invoiceninja)](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Feature-rich invoicing platform with quotes, projects, time tracking, client portal, and many payment gateways. Source-available (Elastic License 2.0 — not OSI open source). Widely used; has a hosted offering.
 
-- **[Akaunting (akaunting/akaunting)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (akaunting/akaunting)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Accounting and invoicing software aimed at freelancers and small businesses (Business Source License). Includes invoicing, expenses, client portal, and basic accounting.
 
-- **[Crater (crater-invoice/crater)](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater (crater-invoice/crater)](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Open-source invoicing app (AGPL-3.0) for freelancers and small businesses built with Laravel & Vue. Tracks invoices, estimates, expenses, and payments.
 
-- **[InvoicePlane (InvoicePlane/InvoicePlane)](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
+- **[InvoicePlane (InvoicePlane/InvoicePlane)](https://github.com/InvoicePlane/InvoicePlane)** [![GitHub_Stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers)  
   Lightweight, long-running open-source invoicing application (MIT). Invoices, quotes, clients, payments, and basic reporting. Simple to self-host.
 
-- **[InvoiceShelf (InvoiceShelf/InvoiceShelf)](https://github.com/InvoiceShelf/InvoiceShelf)** [![GitHub stars](https://img.shields.io/github/stars/InvoiceShelf/InvoiceShelf?style=social&color=white)](https://github.com/InvoiceShelf/InvoiceShelf/stargazers)  
+- **[InvoiceShelf (InvoiceShelf/InvoiceShelf)](https://github.com/InvoiceShelf/InvoiceShelf)** [![GitHub_Stars](https://img.shields.io/github/stars/InvoiceShelf/InvoiceShelf?style=social&color=white)](https://github.com/InvoiceShelf/InvoiceShelf/stargazers)  
   Modern open-source invoicing solution (AGPL-3.0). Create invoices and estimates, track payments and expenses, recurring billing, customer portal, multi-company support, and e-invoicing (ZUGFeRD/Factur-X). Actively maintained fork of Crater.
 
-- **[SolidInvoice (SolidInvoice/SolidInvoice)](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+- **[SolidInvoice (SolidInvoice/SolidInvoice)](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub_Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
   MIT-licensed open-source invoicing software. Quotes, invoices, recurring billing, online payments, and client management. Supports self-hosting (Docker) with an optional hosted option on the same codebase.
 
 ### ⏱️ Time Tracking + Invoicing
 
-- **[Midday (midday-ai/midday)](https://github.com/midday-ai/midday)** [![GitHub stars](https://img.shields.io/github/stars/midday-ai/midday?style=social&color=white)](https://github.com/midday-ai/midday/stargazers)  
+- **[Midday (midday-ai/midday)](https://github.com/midday-ai/midday)** [![GitHub_Stars](https://img.shields.io/github/stars/midday-ai/midday?style=social&color=white)](https://github.com/midday-ai/midday/stargazers)  
   All-in-one open-source business OS for freelancers and contractors (AGPL-3.0). Combines time tracking, invoicing, expense management, bank sync, and financial overviews.
 
-- **[Kimai (kimai/kimai)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (kimai/kimai)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Popular open-source time tracking tool (AGPL-3.0) with strong invoicing capabilities. Track time by project/client and generate invoices from timesheets. Ideal for contractors and agencies that bill by the hour.
 
 ### 📚 Broader Accounting & Billing Platforms
 
-- **[Odoo Community (odoo/odoo)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community (odoo/odoo)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Full open-source ERP suite (LGPL-3.0) with robust invoicing, accounting, CRM, and project modules. Suitable when you need more than standalone invoicing.
 
-- **[ERPNext (frappe/erpnext)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (frappe/erpnext)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP (GPL-3.0) featuring full accounting, contractor/vendor invoicing, purchase orders, and project billing.
 
-- **[Firefly III (firefly-iii/firefly-iii)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III (firefly-iii/firefly-iii)](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Open-source personal and small-business finance manager (AGPL-3.0). Strong for tracking income, expenses, and cash flow; complements dedicated invoicing tools.
 
-- **[Kill Bill (killbill/killbill)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (killbill/killbill)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payments platform (Apache-2.0). Oriented toward recurring/usage-based billing engines and automated contractor retainers.
 
-- **[Bigcapital (bigcapitalhq/bigcapital)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital (bigcapitalhq/bigcapital)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Open-source accounting software (AGPL-3.0) with invoicing, bank reconciliation, multi-currency, and financial reporting. Self-hostable via Docker.
 
 ### ⚡ Lightweight & Emerging Tools
